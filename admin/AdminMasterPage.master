@@ -1,0 +1,170 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="AdminMasterPage.master.cs" Inherits="admin_AdminMasterPage" %>
+
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+    <title>Admin Panel</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+body {
+    margin:0;
+    font-family:'Poppins',sans-serif;
+    background:#f4f6f9;
+}
+
+/* ===== LAYOUT ===== */
+.admin-layout {
+    display:flex;
+    min-height:100vh;
+}
+
+/* ===== SIDEBAR ===== */
+.admin-sidebar {
+    width:260px;
+    background:linear-gradient(180deg,#1f2937,#111827);
+    color:#fff;
+    position:fixed;
+    height:100%;
+    left:0;
+    top:0;
+    padding-top:30px;
+    box-shadow:5px 0 25px rgba(0,0,0,.15);
+}
+
+.admin-brand {
+    text-align:center;
+    font-size:20px;
+    font-weight:600;
+    margin-bottom:40px;
+}
+
+.admin-menu {
+    list-style:none;
+    padding:0;
+    margin:0;
+}
+
+.admin-menu li {
+    margin-bottom:5px;
+}
+
+.admin-menu li a {
+    display:block;
+    padding:12px 25px;
+    color:#d1d5db;
+    text-decoration:none;
+    font-size:14px;
+    transition:0.3s;
+}
+
+.admin-menu li a:hover {
+    background:#374151;
+    padding-left:35px;
+    color:#fff;
+}
+
+/* ACTIVE */
+.admin-menu li a.active {
+    background:#2563eb;
+    color:#fff;
+}
+
+/* ===== CONTENT ===== */
+.admin-content {
+    margin-left:260px;
+    padding:30px;
+    width:100%;
+}
+
+.admin-topbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:30px;
+}
+
+.admin-title {
+    font-size:20px;
+    font-weight:600;
+}
+
+.logout-btn {
+    background:#ef4444;
+    color:#fff;
+    padding:8px 18px;
+    border-radius:6px;
+    text-decoration:none;
+    transition:.3s;
+}
+
+.logout-btn:hover {
+    background:#dc2626;
+}
+
+@media(max-width:768px){
+    .admin-sidebar{ width:220px; }
+    .admin-content{ margin-left:220px; }
+}
+    </style>
+
+    <asp:ContentPlaceHolder ID="head" runat="server" />
+</head>
+
+<body>
+<form id="form1" runat="server">
+
+<div class="admin-layout">
+
+    <!-- SIDEBAR -->
+    <div class="admin-sidebar">
+
+        <div class="admin-brand">
+            Admin Panel
+        </div>
+
+        <ul class="admin-menu">
+
+            <li><a id="A12" runat="server" data-page="dashboard.aspx" href="dashboard.aspx">Dashboard</a></li>
+            <li><a id="A1" runat="server" data-page="addcategory.aspx" href="addcategory.aspx">Add Category</a></li>
+
+            <li><a id="A2" runat="server" data-page="addparentcategory.aspx" href="addparentcategory.aspx">Add Parent Category</a></li>
+
+            <li><a id="A3" runat="server" data-page="addslider.aspx" href="addslider.aspx">Add Slider</a></li>
+
+            <li><a id="A4" runat="server" data-page="addblog.aspx" href="addblog.aspx">Add Blog</a></li>
+
+            <li><a id="A5" runat="server" data-page="managecategory.aspx" href="managecategory.aspx">Manage Category</a></li>
+
+            <li><a id="A6" runat="server" data-page="managecontactmessages.aspx" href="managecontactmessages.aspx">Contact Messages</a></li>
+
+            <li><a id="A7" runat="server" data-page="manageratings.aspx" href="manageratings.aspx">Ratings</a></li>
+              <li><a id="A11" runat="server" data-page="manageslider.aspx" href="manageslider.aspx">Manage Slider</a></li>
+            <li><a id="A8" runat="server" data-page="manageblogs.aspx" href="manageblogs.aspx">Manage Blogs</a></li>
+
+            <li><a id="A10" runat="server" data-page="managesellers.aspx" href="managesellers.aspx">Manage Sellers</a></li>
+           
+            <li><a id="A9" runat="server" data-page="managetestimonials.aspx" href="managetestimonials.aspx">Testimonials</a></li>
+           
+        </ul>
+
+    </div>
+
+    <!-- CONTENT -->
+    <div class="admin-content">
+
+        <div class="admin-topbar">
+            <div class="admin-title">Dashboard</div>
+            <a href="logout.aspx" class="logout-btn">Logout</a>
+        </div>
+
+        <asp:ContentPlaceHolder ID="ContentPlaceHolder1" runat="server" />
+
+    </div>
+
+</div>
+
+</form>
+</body>
+</html>

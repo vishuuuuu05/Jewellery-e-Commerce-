@@ -1,0 +1,336 @@
+﻿<%@ Master Language="C#" AutoEventWireup="true" CodeFile="UserMasterPage.master.cs" Inherits="UserMasterPage" %>
+
+<!DOCTYPE html>
+
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head id="Head1" runat="server">
+
+<title>Regalia - Premium Jewellery & Fashion Store</title>
+
+<meta charset="utf-8" />
+<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+
+<meta name="description" content="Regalia is an online jewellery and fashion store offering premium rings, necklaces, earrings and accessories with the best quality and price." />
+
+<meta name="keywords" content="jewellery store, rings, necklace, earrings, fashion accessories, online jewellery shopping, Regalia jewellery" />
+
+<meta name="author" content="Regalia Store" />
+
+<meta name="robots" content="index, follow" />
+
+<link rel="canonical" href="https://yourdomain.com/" />
+
+<!-- Open Graph for Social Sharing -->
+<meta property="og:title" content="Regalia Jewellery Store" />
+<meta property="og:description" content="Shop premium jewellery and fashion accessories online at Regalia." />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="https://yourdomain.com/" />
+<meta property="og:image" content="https://yourdomain.com/images/og-image.jpg" />
+
+<!-- Twitter Card -->
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Regalia Jewellery Store" />
+<meta name="twitter:description" content="Premium jewellery and accessories online store." />
+<meta name="twitter:image" content="https://yourdomain.com/images/og-image.jpg" />
+
+<!-- Favicon -->
+<link rel="icon" type="image/png" sizes="32x32" href="favicon/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="favicon/apple-touch-icon.png">
+
+<meta name="theme-color" content="#ffffff">
+
+<!-- Bootstrap -->
+<link rel="stylesheet" href="css/bootstrap.min.css">
+<link rel="stylesheet" href="css/bootstrap-theme.min.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="css/fontawesome-all.min.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+
+<!-- Vendors -->
+<link rel="stylesheet" href="vendors/owl.carousel/css/owl.carousel.min.css">
+<link rel="stylesheet" href="vendors/flexslider/flexslider.css">
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Domine:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- Main CSS -->
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/responsive.css">
+
+<asp:ContentPlaceHolder id="head" runat="server"></asp:ContentPlaceHolder>
+
+</head>
+<body>
+    <form id="form1" runat="server">
+    
+          <a href="#" id="back-to-top" title="Back to top">&uarr;</a>
+      <header class="row" id="header3">
+         <div class="row m0 logo_line">
+            <div class="container">
+               <div class="row">
+                  <div class="col-sm-3 logo">
+                     <a href="index.aspx" class="logo_a">
+                         <img src="images/Regalia-logo-light.png" alt="Regalia"> 
+                        
+                     </a>
+                  </div>
+                  <div class="col-sm-9 searchSec">
+                     <div class="col-sm-12 col-lg-12 pull-right">
+                        <div class="fright wishlistCompare">
+                           <ul class="nav">
+                              <li class="searchSec_li">
+                                <div class="fright searchForm">
+                                    <div action="#" method="get">
+                                       <div class="input-group">
+
+    <asp:TextBox 
+        ID="txtSearch" 
+        runat="server"
+        CssClass="form-control"
+        placeholder="Search Products">
+    </asp:TextBox>
+
+    <span class="input-group-btn searchIco">
+        <asp:LinkButton 
+            ID="btnSearch" 
+            runat="server"
+            CssClass="btn "
+            OnClick="btnSearch_Click">
+            <i class="fas fa-search"></i>
+        </asp:LinkButton>
+    </span>
+
+</div>
+                                       <!-- /input-group -->
+                                    </div>
+                                 </div>
+                              </li>
+                             <li>
+    <a href="wishlist.aspx">
+        <span class="wish">
+            <i class="fas fa-heart"></i>
+            <sup>
+                <asp:Label ID="lblWishlistCount" runat="server" Text="0"></asp:Label>
+            </sup>
+        </span>
+        <span>Wishlist</span>
+    </a>
+</li>
+
+<li class="h_cart">
+    <a href="cart.aspx">
+        <span class="wish">
+            <i class="fas fa-shopping-cart"></i>
+            <sup>
+                <asp:Label ID="lblCartCount" runat="server" Text="0"></asp:Label>
+            </sup>
+        </span>
+        <span>My cart</span>
+    </a>
+</li>
+                           </ul>
+                        </div>
+                     </div>
+                     <div class="col-sm-12">
+                        <nav class="navbar navbar-default m0 navbar-static-top">
+                              <div>
+                                 <!-- Brand and toggle get grouped for better mobile display -->
+                                 <div class="navbar-header">
+                                    <button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#mainNav">
+                                    <i class="fas fa-bars"></i> MENU
+                                    </button>
+                                 </div>
+                                 <!-- Collect the nav links, forms, and other content for toggling -->
+                                 <div class="collapse navbar-collapse" id="mainNav">
+                                    <ul class="nav navbar-nav">
+                                    
+                                      <li class="demo1"><a href="index.aspx">Home</a></li>
+                                       <li><a href="about.aspx">About Us</a></li>
+                                        <li><a href="products.aspx">Products</a></li>
+                                        <li><a href="blog.aspx">Blog</a></li>
+                                       <li><a href="contact.aspx">Contact Us</a></li>
+
+                               
+                                       <li class="offers_navbtn btn" ><a href="/seller/sellerdashboard.aspx"><i class="fas fa-user"></i><span>Seller</span></a></li>
+                                       <li class="offers_navbtn" ><a href="myaccount.aspx"><i class="fas fa-user"></i><span>Account</span></a></li>
+                                     
+                                       
+
+                                      
+                                    </ul>
+                                 </div>
+                                 <!-- /.navbar-collapse -->
+                              </div>
+                              <!-- /.container-fluid -->
+                           </nav>
+                     </div>
+                  </div>
+               </div>
+            </div>
+         </div>
+         
+      </header>
+
+
+        <asp:ContentPlaceHolder id="ContentPlaceHolder1" runat="server">
+        
+        </asp:ContentPlaceHolder>
+
+        <footer class="row footer2">
+         <div class="row m0 topFooter">
+             
+            <div class="container line2">
+               <div class="row">
+                  <div class="col-sm-3 widget">
+                     <div class="row m0">
+                        <h4>About Regalia</h4>
+                        <p>We provide the best Quality of products to you.We are always here to help our lovely customers.</p>
+                        <ul class="list-inline">
+                           <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                           <li><a href="#"><i class="fab fa-twitter"></i></a></li>
+                           <li><a href="#"><i class="fab fa-instagram"></i></a></li>
+                        </ul>
+                     </div>
+                  </div>
+                  <div class="col-sm-3 widget">
+                     <div class="row m0">
+    <h4>Top Shops</h4>
+
+    <asp:Repeater ID="rptTopShops" runat="server">
+        <HeaderTemplate>
+            <ul class="nav collumn-2">
+        </HeaderTemplate>
+
+        <ItemTemplate>
+            <li>
+                <a href='products.aspx?shopid=<%# Eval("ShopID") %>'>
+                    <%# Eval("ShopName") %>
+                </a>
+            </li>
+        </ItemTemplate>
+
+        <FooterTemplate>
+            </ul>
+        </FooterTemplate>
+    </asp:Repeater>
+
+</div>
+                  </div>
+                  <div class="col-sm-3 widget">
+                     <div class="row m0">
+    <h4>Categories</h4>
+
+    <asp:Repeater ID="rptCategories" runat="server">
+        <HeaderTemplate>
+            <ul class="tags">
+        </HeaderTemplate>
+
+        <ItemTemplate>
+            <li>
+                <a href='products.aspx?catid=<%# Eval("CategoryID") %>'>
+                    <%# Eval("CategoryName") %>
+                </a>
+            </li>
+        </ItemTemplate>
+
+        <FooterTemplate>
+            </ul>
+        </FooterTemplate>
+    </asp:Repeater>
+
+</div>
+                  </div>
+                  
+                  <div class="col-sm-3 widget">
+    <div class="row m0">
+        <h4>Latest Blogs</h4>
+
+        <asp:Repeater ID="rptFooterBlogs" runat="server">
+            <ItemTemplate>
+
+                <div class="footer-blog-item">
+
+                    <div class="footer-blog-img">
+                        <a href='singleblog.aspx?id=<%# Eval("BlogID") %>'>
+                            <img src='<%# Eval("BlogImage") %>' alt="">
+                        </a>
+                    </div>
+
+                    <div class="footer-blog-content">
+                        <a href='singleblog.aspx?id=<%# Eval("BlogID") %>'>
+                            <%# Eval("Title") %>
+                        </a>
+                    </div>
+
+                </div>
+
+            </ItemTemplate>
+        </asp:Repeater>
+
+    </div>
+</div>
+               </div>
+            </div>
+         </div>
+         <div class="row m0 copyRight">
+            <div class="container">
+               <div class="row">
+                  <div class="fleft">&copy; 2026 <a href="index.html">Regalia</a> All Rights Reserved.</div>
+                  <ul class="nav nav-pills fright">
+                     <li><a href="index.aspx">Home</a></li>
+                     <li><a href="about.aspx">about</a></li>
+                     <li><a href="blog.aspx">blog</a></li>
+                     <li><a href="contact.aspx">contact</a></li>
+                  </ul>
+               </div>
+            </div>
+         </div>
+      </footer>
+        <style>
+            .footer-blog-item {
+    display: flex;
+    margin-bottom: 15px;
+}
+
+.footer-blog-img img {
+    width: 70px;
+    height: 60px;
+    object-fit: cover;
+    margin-right: 10px;
+    border-radius: 4px;
+}
+
+.footer-blog-content a {
+    font-size: 13px;
+    color: #ccc;
+    text-decoration: none;
+}
+
+.footer-blog-content a:hover {
+    color: #fff;
+}
+        </style>
+      
+          <script src="js/jquery-2.1.3.min.js"></script>
+      <!--Google Maps-->
+      <script src="https://maps.googleapis.com/maps/api/js"></script>
+      <!--Bootstrap JS-->
+      <script src="js/bootstrap.min.js"></script>
+      <!--Owl Carousel-->
+      <script src="vendors/owl.carousel/js/owl.carousel.min.js"></script>
+      <!--Isotope-->
+      <script src="vendors/isotope/isotope-custom.js"></script>
+      <!--FlexSlider-->
+      <script src="vendors/flexslider/jquery.flexslider-min.js"></script>
+      <!--Regalia JS-->
+      <script src="js/regalia.js"></script>
+
+
+  
+   
+    </form>
+</body>
+</html>
